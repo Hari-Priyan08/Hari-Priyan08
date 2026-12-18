@@ -1,3 +1,5 @@
+<img src="./signal.svg" width="100%" alt="Hari Priyan R — VLSI design, FPGA and embedded systems">
+
 ## From Verilog to the board
 
 I'm Hari, an Electrical and Electronics Engineering student specializing in VLSI at Chennai Institute of Technology. My favorite part of a build is seeing a signal I simulated show up on real hardware.
