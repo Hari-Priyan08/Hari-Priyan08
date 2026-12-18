@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="400" viewBox="0 0 1200 400">
+<style>
+text{font-family:Consolas,monospace;fill:#9bbac6;font-size:22px}
+.mint{fill:#69ffce}
+.pulse{stroke:#69ffce;stroke-width:3;stroke-dasharray:17 300;animation:flow 2.4s linear infinite}
+@keyframes flow{from{stroke-dashoffset:30}to{stroke-dashoffset:-287}}
+.clk{animation:clock 4s linear infinite}
+@keyframes clock{to{stroke-dashoffset:-1020}}
+@media(prefers-reduced-motion:reduce){.pulse,.clk{animation:none}}
+</style>
+<defs>
+<radialGradient id="glow"><stop stop-color="#0d5058"/><stop offset="1" stop-color="#060e19"/></radialGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#284453"/></pattern>
+<g id="side" fill="none" stroke="#28717a" stroke-width="2"><path d="M84 -66H128L194 -120H241"/><circle cx="241" cy="-120" r="3" fill="#448889"/><path class="pulse" style="animation-delay:-1.62s" d="M84 -66H128L194 -120H241"/><path d="M84 -55H125L180 -100H288"/><circle cx="288" cy="-100" r="3" fill="#448889"/><path d="M84 -44H122L166 -80H257"/><circle cx="257" cy="-80" r="3" fill="#448889"/><path d="M84 -33H119L152 -60H226"/><circle cx="226" cy="-60" r="3" fill="#448889"/><path class="pulse" style="animation-delay:-0.81s" d="M84 -33H119L152 -60H226"/><path d="M84 -22H116L138 -40H273"/><circle cx="273" cy="-40" r="3" fill="#448889"/><path d="M84 -11H113L124 -20H242"/><circle cx="242" cy="-20" r="3" fill="#448889"/><path d="M84 0H110L110 0H211"/><circle cx="211" cy="0" r="3" fill="#448889"/><path class="pulse" style="animation-delay:0s" d="M84 0H110L110 0H211"/><path d="M84 11H113L124 20H258"/><circle cx="258" cy="20" r="3" fill="#448889"/><path d="M84 22H116L138 40H227"/><circle cx="227" cy="40" r="3" fill="#448889"/><path d="M84 33H119L152 60H274"/><circle cx="274" cy="60" r="3" fill="#448889"/><path class="pulse" style="animation-delay:0.81s" d="M84 33H119L152 60H274"/><path d="M84 44H122L166 80H243"/><circle cx="243" cy="80" r="3" fill="#448889"/><path d="M84 55H125L180 100H212"/><circle cx="212" cy="100" r="3" fill="#448889"/><path d="M84 66H128L194 120H259"/><circle cx="259" cy="120" r="3" fill="#448889"/><path class="pulse" style="animation-delay:1.62s" d="M84 66H128L194 120H259"/><g stroke="#95d5c8" stroke-width="5"><path d="M84 -66h14"/><path d="M84 -55h14"/><path d="M84 -44h14"/><path d="M84 -33h14"/><path d="M84 -22h14"/><path d="M84 -11h14"/><path d="M84 0h14"/><path d="M84 11h14"/><path d="M84 22h14"/><path d="M84 33h14"/><path d="M84 44h14"/><path d="M84 55h14"/><path d="M84 66h14"/></g></g>
+<path id="clock" d="M60 342v-26h25v26h25v-26h25v26h25v-26h25v26h25v-26h25v26h25v-26h25v26h25v-26h25v26h25v-26h25v26h25v-26h25v26h25v-26h25v26h25v-26h25v26h25"/>
+</defs>
+<rect width="1200" height="400" fill="#060e19"/><circle cx="930" cy="200" r="560" fill="url(#glow)"/><rect width="1200" height="400" fill="url(#dots)"/>
+<g transform="translate(930 200)"><use xlink:href="#side" transform="rotate(0)"/><use xlink:href="#side" transform="rotate(90)"/><use xlink:href="#side" transform="rotate(180)"/><use xlink:href="#side" transform="rotate(270)"/>
+<rect x="-88" y="-88" width="176" height="176" rx="10" fill="#0a1b29" stroke="#69ffce" stroke-width="2"/><rect x="-80" y="-80" width="160" height="160" rx="10" fill="#0a1b29" stroke="#276572" stroke-width="2"/><rect x="-65" y="-65" width="130" height="130" rx="10" fill="#0a1b29" stroke="#458389" stroke-width="2"/>
+<text text-anchor="middle" y="16" class="mint" style="font-size:66px;font-weight:bold">HP</text><text text-anchor="middle" y="45" style="font-size:17px">REV 08</text></g>
+<text x="60" y="72" class="mint" style="font-size:19px">HARI-PRIYAN08   /   CHENNAI, IN</text>
+<text x="55" y="190" style="font:bold 88px Arial,sans-serif;fill:#eefaff">Hari Priyan R</text>
+<text x="60" y="252" xml:space="preserve">VLSI DESIGN   /   FPGA   /   EMBEDDED SYSTEMS</text>
+<g fill="none"><use xlink:href="#clock" stroke="#38717d" stroke-width="2"/><use xlink:href="#clock" class="clk" stroke="#69ffce" stroke-width="4" stroke-dasharray="52 968"/></g></svg>
