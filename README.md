@@ -10,6 +10,7 @@ I'm Hari, an Electrical and Electronics Engineering student specializing in VLSI
 
 | Project | What I built |
 | :--- | :--- |
+| [**RTL Power Prediction ↗**](https://github.com/Goku-2307/RTL-Power-Prediction) | Team project with [Gokul](https://github.com/Goku-2307). We use RTL structure and waveform activity to estimate circuit power and identify hotspots. |
 | [**TerraScout ↗**](https://github.com/Hari-Priyan08/TerraScout-ESP32) | A four-wheel rover with an ESP32-CAM, a separate motion controller and a checksummed UART link. [See the prototype in motion](https://github.com/Hari-Priyan08/TerraScout-ESP32/blob/main/media/demo.mp4). |
 | [**SimBridge ↗**](https://github.com/Hari-Priyan08/SimBridge-HIL) | Four ESP8266 pushbuttons control a KUKA youBot and a DJI Mavic 2 Pro in Webots through a Python serial-to-UDP bridge. |
 | [**UART on FPGA ↗**](https://github.com/Hari-Priyan08/UART-Communication-Protocol) | Verilog UART for my Arty S7-50 project. The internal loopback test checks 256 byte values and the busy/ready handshake. |
