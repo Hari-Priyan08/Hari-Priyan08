@@ -10,8 +10,9 @@ I'm Hari, an Electrical and Electronics Engineering student specializing in VLSI
 
 | Project | What I built |
 | :--- | :--- |
-| [**UART on FPGA ↗**](https://github.com/Hari-Priyan08/UART-Communication-Protocol) | A serial echo demo on the Arty S7-50. The receiver samples at 16× the baud rate, and the transmitter sends each byte back to the terminal. |
-| [**FinWell ↗**](https://github.com/Hari-Priyan08/FINWELL_final) | A personal finance dashboard that reads transaction files and runs a local language model through Ollama. |
+| [**ESP32 Rover ↗**](https://github.com/Hari-Priyan08/ESP32-Rover) | A four-wheel rover with an ESP32-CAM, a separate motion controller and a checksummed UART link. [See the prototype in motion](https://github.com/Hari-Priyan08/ESP32-Rover/blob/main/media/demo.mp4). |
+| [**UART on FPGA ↗**](https://github.com/Hari-Priyan08/UART-Communication-Protocol) | Verilog UART for my Arty S7-50 project. The internal loopback test checks 256 byte values and the busy/ready handshake. |
+| [**FinWell ↗**](https://github.com/Hari-Priyan08/FINWELL_final) | A React and FastAPI dashboard that reconciles statement records and uses a local model to explain calculations. |
 
 ### Tools I use
 
